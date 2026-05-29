@@ -97,20 +97,6 @@ The report is designed with a modern dark-themed UI and interactive analytics fe
 - Interactive slicers and filters
 - Responsive visual layout
 - Business-focused storytelling visuals
-
----
-
-# 📂 Project Structure
-
-```bash
-📦 Shopify-Sales-Customer-Funnel-Dashboard
- ┣ 📂 Dataset
- ┣ 📂 Dashboard Screenshots
- ┣ 📂 PowerBI File
- ┣ 📜 README.md
- ┗ 📜 Shopify_Sales_Report.pbix
-```
-
 ---
 
 # 📸 Dashboard Preview
